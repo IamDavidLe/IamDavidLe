@@ -60,7 +60,6 @@ I'm a Computer Science undergraduate at **San Francisco Bay University** (`2026�
 
 - **1st Place** — SFBU NVIDIA DGX Spark Hackathon 2026
 - **2nd Place** — Flower Labs Collaborative Agent Hackathon at Stanford
-- **3rd Place** — Verizon BayHack 2.0
 - **4th in California & 15th Regional** — ICPC Division 2 *(Team SFBU 404NotFound)*
 - **Top 6 & 3rd Community Pick** — HarnessRouter Berkeley vs. Stanford
 - **Achiever Leadership Scholarship** — San Francisco Bay University
