@@ -67,7 +67,7 @@ I'm a Computer Science undergraduate at **San Francisco Bay University** (`2026â
 
 <div align="center">
 
-<a href="https://leetcode.com/u/JiaPark/"><img src="https://leetcard.jacoblin.cool/JiaPark?theme=dark&amp;font=Fira%20Code&amp;ext=heatmap" width="540" alt="JiaPark's live LeetCode solved-problem stats and 52-week contribution heatmap"></a>
+<a href="https://leetcode.com/u/JiaPark/"><img src="https://leetcard.jacoblin.cool/JiaPark?theme=dark&amp;font=Fira%20Code&amp;ext=heatmap" width="100%" alt="JiaPark's live LeetCode solved-problem stats and 52-week contribution heatmap"></a>
 
 <sub>Live LeetCode stats and 52-week submission heatmap Â· <a href="https://leetcode.com/u/JiaPark/">leetcode.com/u/JiaPark</a></sub>
 
